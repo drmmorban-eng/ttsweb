@@ -1,3 +1,21 @@
+---
+title: Real-Time TTS Engine
+emoji: 🔊
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_file: tts_webapp.py  # <-- تم التعديل هنا
+pinned: false
+---
+
+# Edge-TTS API Engine
+
+This is a simple Flask API that uses the `edge-tts` library to generate high-quality text-to-speech audio and timing data (VTT).
+
+**Endpoint:** `/generate-tts`
+**Method:** `POST`
+**Body:** `{ "text": "Your text here" }`
+
 # Edge TTS Web Application
 
 A web-based text-to-speech application using Microsoft Edge's TTS technology.
