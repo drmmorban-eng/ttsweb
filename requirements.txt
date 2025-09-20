@@ -2,3 +2,5 @@ edge-tts
 flask
 gtts
 pyttsx3
+flask-cors
+gunicorn
