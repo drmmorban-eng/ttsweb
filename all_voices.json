@@ -1,0 +1,3105 @@
+{
+  "af-ZA": [
+    {
+      "name": "af-ZA-AdriNeural",
+      "gender": "Female",
+      "display_name": "af-ZA - af-ZA-AdriNeural (Female)"
+    },
+    {
+      "name": "af-ZA-WillemNeural",
+      "gender": "Male",
+      "display_name": "af-ZA - af-ZA-WillemNeural (Male)"
+    }
+  ],
+  "am-ET": [
+    {
+      "name": "am-ET-AmehaNeural",
+      "gender": "Male",
+      "display_name": "am-ET - am-ET-AmehaNeural (Male)"
+    },
+    {
+      "name": "am-ET-MekdesNeural",
+      "gender": "Female",
+      "display_name": "am-ET - am-ET-MekdesNeural (Female)"
+    }
+  ],
+  "ar-AE": [
+    {
+      "name": "ar-AE-FatimaNeural",
+      "gender": "Female",
+      "display_name": "ar-AE - ar-AE-FatimaNeural (Female)"
+    },
+    {
+      "name": "ar-AE-HamdanNeural",
+      "gender": "Male",
+      "display_name": "ar-AE - ar-AE-HamdanNeural (Male)"
+    }
+  ],
+  "ar-BH": [
+    {
+      "name": "ar-BH-AliNeural",
+      "gender": "Male",
+      "display_name": "ar-BH - ar-BH-AliNeural (Male)"
+    },
+    {
+      "name": "ar-BH-LailaNeural",
+      "gender": "Female",
+      "display_name": "ar-BH - ar-BH-LailaNeural (Female)"
+    }
+  ],
+  "ar-DZ": [
+    {
+      "name": "ar-DZ-AminaNeural",
+      "gender": "Female",
+      "display_name": "ar-DZ - ar-DZ-AminaNeural (Female)"
+    },
+    {
+      "name": "ar-DZ-IsmaelNeural",
+      "gender": "Male",
+      "display_name": "ar-DZ - ar-DZ-IsmaelNeural (Male)"
+    }
+  ],
+  "ar-EG": [
+    {
+      "name": "ar-EG-SalmaNeural",
+      "gender": "Female",
+      "display_name": "ar-EG - ar-EG-SalmaNeural (Female)"
+    },
+    {
+      "name": "ar-EG-ShakirNeural",
+      "gender": "Male",
+      "display_name": "ar-EG - ar-EG-ShakirNeural (Male)"
+    }
+  ],
+  "ar-IQ": [
+    {
+      "name": "ar-IQ-BasselNeural",
+      "gender": "Male",
+      "display_name": "ar-IQ - ar-IQ-BasselNeural (Male)"
+    },
+    {
+      "name": "ar-IQ-RanaNeural",
+      "gender": "Female",
+      "display_name": "ar-IQ - ar-IQ-RanaNeural (Female)"
+    }
+  ],
+  "ar-JO": [
+    {
+      "name": "ar-JO-SanaNeural",
+      "gender": "Female",
+      "display_name": "ar-JO - ar-JO-SanaNeural (Female)"
+    },
+    {
+      "name": "ar-JO-TaimNeural",
+      "gender": "Male",
+      "display_name": "ar-JO - ar-JO-TaimNeural (Male)"
+    }
+  ],
+  "ar-KW": [
+    {
+      "name": "ar-KW-FahedNeural",
+      "gender": "Male",
+      "display_name": "ar-KW - ar-KW-FahedNeural (Male)"
+    },
+    {
+      "name": "ar-KW-NouraNeural",
+      "gender": "Female",
+      "display_name": "ar-KW - ar-KW-NouraNeural (Female)"
+    }
+  ],
+  "ar-LB": [
+    {
+      "name": "ar-LB-LaylaNeural",
+      "gender": "Female",
+      "display_name": "ar-LB - ar-LB-LaylaNeural (Female)"
+    },
+    {
+      "name": "ar-LB-RamiNeural",
+      "gender": "Male",
+      "display_name": "ar-LB - ar-LB-RamiNeural (Male)"
+    }
+  ],
+  "ar-LY": [
+    {
+      "name": "ar-LY-ImanNeural",
+      "gender": "Female",
+      "display_name": "ar-LY - ar-LY-ImanNeural (Female)"
+    },
+    {
+      "name": "ar-LY-OmarNeural",
+      "gender": "Male",
+      "display_name": "ar-LY - ar-LY-OmarNeural (Male)"
+    }
+  ],
+  "ar-MA": [
+    {
+      "name": "ar-MA-JamalNeural",
+      "gender": "Male",
+      "display_name": "ar-MA - ar-MA-JamalNeural (Male)"
+    },
+    {
+      "name": "ar-MA-MounaNeural",
+      "gender": "Female",
+      "display_name": "ar-MA - ar-MA-MounaNeural (Female)"
+    }
+  ],
+  "ar-OM": [
+    {
+      "name": "ar-OM-AbdullahNeural",
+      "gender": "Male",
+      "display_name": "ar-OM - ar-OM-AbdullahNeural (Male)"
+    },
+    {
+      "name": "ar-OM-AyshaNeural",
+      "gender": "Female",
+      "display_name": "ar-OM - ar-OM-AyshaNeural (Female)"
+    }
+  ],
+  "ar-QA": [
+    {
+      "name": "ar-QA-AmalNeural",
+      "gender": "Female",
+      "display_name": "ar-QA - ar-QA-AmalNeural (Female)"
+    },
+    {
+      "name": "ar-QA-MoazNeural",
+      "gender": "Male",
+      "display_name": "ar-QA - ar-QA-MoazNeural (Male)"
+    }
+  ],
+  "ar-SA": [
+    {
+      "name": "ar-SA-HamedNeural",
+      "gender": "Male",
+      "display_name": "ar-SA - ar-SA-HamedNeural (Male)"
+    },
+    {
+      "name": "ar-SA-ZariyahNeural",
+      "gender": "Female",
+      "display_name": "ar-SA - ar-SA-ZariyahNeural (Female)"
+    }
+  ],
+  "ar-SY": [
+    {
+      "name": "ar-SY-AmanyNeural",
+      "gender": "Female",
+      "display_name": "ar-SY - ar-SY-AmanyNeural (Female)"
+    },
+    {
+      "name": "ar-SY-LaithNeural",
+      "gender": "Male",
+      "display_name": "ar-SY - ar-SY-LaithNeural (Male)"
+    }
+  ],
+  "ar-TN": [
+    {
+      "name": "ar-TN-HediNeural",
+      "gender": "Male",
+      "display_name": "ar-TN - ar-TN-HediNeural (Male)"
+    },
+    {
+      "name": "ar-TN-ReemNeural",
+      "gender": "Female",
+      "display_name": "ar-TN - ar-TN-ReemNeural (Female)"
+    }
+  ],
+  "ar-YE": [
+    {
+      "name": "ar-YE-MaryamNeural",
+      "gender": "Female",
+      "display_name": "ar-YE - ar-YE-MaryamNeural (Female)"
+    },
+    {
+      "name": "ar-YE-SalehNeural",
+      "gender": "Male",
+      "display_name": "ar-YE - ar-YE-SalehNeural (Male)"
+    }
+  ],
+  "as-IN": [
+    {
+      "name": "as-IN-PriyomNeural",
+      "gender": "Male",
+      "display_name": "as-IN - as-IN-PriyomNeural (Male)"
+    },
+    {
+      "name": "as-IN-YashicaNeural",
+      "gender": "Female",
+      "display_name": "as-IN - as-IN-YashicaNeural (Female)"
+    }
+  ],
+  "az-AZ": [
+    {
+      "name": "az-AZ-BabekNeural",
+      "gender": "Male",
+      "display_name": "az-AZ - az-AZ-BabekNeural (Male)"
+    },
+    {
+      "name": "az-AZ-BanuNeural",
+      "gender": "Female",
+      "display_name": "az-AZ - az-AZ-BanuNeural (Female)"
+    }
+  ],
+  "bg-BG": [
+    {
+      "name": "bg-BG-BorislavNeural",
+      "gender": "Male",
+      "display_name": "bg-BG - bg-BG-BorislavNeural (Male)"
+    },
+    {
+      "name": "bg-BG-KalinaNeural",
+      "gender": "Female",
+      "display_name": "bg-BG - bg-BG-KalinaNeural (Female)"
+    }
+  ],
+  "bn-BD": [
+    {
+      "name": "bn-BD-NabanitaNeural",
+      "gender": "Female",
+      "display_name": "bn-BD - bn-BD-NabanitaNeural (Female)"
+    },
+    {
+      "name": "bn-BD-PradeepNeural",
+      "gender": "Male",
+      "display_name": "bn-BD - bn-BD-PradeepNeural (Male)"
+    }
+  ],
+  "bn-IN": [
+    {
+      "name": "bn-IN-BashkarNeural",
+      "gender": "Male",
+      "display_name": "bn-IN - bn-IN-BashkarNeural (Male)"
+    },
+    {
+      "name": "bn-IN-TanishaaNeural",
+      "gender": "Female",
+      "display_name": "bn-IN - bn-IN-TanishaaNeural (Female)"
+    }
+  ],
+  "bs-BA": [
+    {
+      "name": "bs-BA-GoranNeural",
+      "gender": "Male",
+      "display_name": "bs-BA - bs-BA-GoranNeural (Male)"
+    },
+    {
+      "name": "bs-BA-VesnaNeural",
+      "gender": "Female",
+      "display_name": "bs-BA - bs-BA-VesnaNeural (Female)"
+    }
+  ],
+  "ca-ES": [
+    {
+      "name": "ca-ES-AlbaNeural",
+      "gender": "Female",
+      "display_name": "ca-ES - ca-ES-AlbaNeural (Female)"
+    },
+    {
+      "name": "ca-ES-EnricNeural",
+      "gender": "Male",
+      "display_name": "ca-ES - ca-ES-EnricNeural (Male)"
+    },
+    {
+      "name": "ca-ES-JoanaNeural",
+      "gender": "Female",
+      "display_name": "ca-ES - ca-ES-JoanaNeural (Female)"
+    }
+  ],
+  "cs-CZ": [
+    {
+      "name": "cs-CZ-AntoninNeural",
+      "gender": "Male",
+      "display_name": "cs-CZ - cs-CZ-AntoninNeural (Male)"
+    },
+    {
+      "name": "cs-CZ-VlastaNeural",
+      "gender": "Female",
+      "display_name": "cs-CZ - cs-CZ-VlastaNeural (Female)"
+    }
+  ],
+  "cy-GB": [
+    {
+      "name": "cy-GB-AledNeural",
+      "gender": "Male",
+      "display_name": "cy-GB - cy-GB-AledNeural (Male)"
+    },
+    {
+      "name": "cy-GB-NiaNeural",
+      "gender": "Female",
+      "display_name": "cy-GB - cy-GB-NiaNeural (Female)"
+    }
+  ],
+  "da-DK": [
+    {
+      "name": "da-DK-ChristelNeural",
+      "gender": "Female",
+      "display_name": "da-DK - da-DK-ChristelNeural (Female)"
+    },
+    {
+      "name": "da-DK-JeppeNeural",
+      "gender": "Male",
+      "display_name": "da-DK - da-DK-JeppeNeural (Male)"
+    }
+  ],
+  "de-AT": [
+    {
+      "name": "de-AT-IngridNeural",
+      "gender": "Female",
+      "display_name": "de-AT - de-AT-IngridNeural (Female)"
+    },
+    {
+      "name": "de-AT-JonasNeural",
+      "gender": "Male",
+      "display_name": "de-AT - de-AT-JonasNeural (Male)"
+    }
+  ],
+  "de-CH": [
+    {
+      "name": "de-CH-JanNeural",
+      "gender": "Male",
+      "display_name": "de-CH - de-CH-JanNeural (Male)"
+    },
+    {
+      "name": "de-CH-LeniNeural",
+      "gender": "Female",
+      "display_name": "de-CH - de-CH-LeniNeural (Female)"
+    }
+  ],
+  "de-DE": [
+    {
+      "name": "de-DE-AmalaNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-AmalaNeural (Female)"
+    },
+    {
+      "name": "de-DE-BerndNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-BerndNeural (Male)"
+    },
+    {
+      "name": "de-DE-ChristophNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-ChristophNeural (Male)"
+    },
+    {
+      "name": "de-DE-ConradNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-ConradNeural (Male)"
+    },
+    {
+      "name": "de-DE-ElkeNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-ElkeNeural (Female)"
+    },
+    {
+      "name": "de-DE-FlorianMultilingualNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-FlorianMultilingualNeural (Male)"
+    },
+    {
+      "name": "de-DE-GiselaNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-GiselaNeural (Female)"
+    },
+    {
+      "name": "de-DE-KasperNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-KasperNeural (Male)"
+    },
+    {
+      "name": "de-DE-KatjaNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-KatjaNeural (Female)"
+    },
+    {
+      "name": "de-DE-KillianNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-KillianNeural (Male)"
+    },
+    {
+      "name": "de-DE-KlarissaNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-KlarissaNeural (Female)"
+    },
+    {
+      "name": "de-DE-KlausNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-KlausNeural (Male)"
+    },
+    {
+      "name": "de-DE-LouisaNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-LouisaNeural (Female)"
+    },
+    {
+      "name": "de-DE-MajaNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-MajaNeural (Female)"
+    },
+    {
+      "name": "de-DE-RalfNeural",
+      "gender": "Male",
+      "display_name": "de-DE - de-DE-RalfNeural (Male)"
+    },
+    {
+      "name": "de-DE-SeraphinaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-SeraphinaMultilingualNeural (Female)"
+    },
+    {
+      "name": "de-DE-TanjaNeural",
+      "gender": "Female",
+      "display_name": "de-DE - de-DE-TanjaNeural (Female)"
+    }
+  ],
+  "el-GR": [
+    {
+      "name": "el-GR-AthinaNeural",
+      "gender": "Female",
+      "display_name": "el-GR - el-GR-AthinaNeural (Female)"
+    },
+    {
+      "name": "el-GR-NestorasNeural",
+      "gender": "Male",
+      "display_name": "el-GR - el-GR-NestorasNeural (Male)"
+    }
+  ],
+  "en-AU": [
+    {
+      "name": "en-AU-AnnetteNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-AnnetteNeural (Female)"
+    },
+    {
+      "name": "en-AU-CarlyNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-CarlyNeural (Female)"
+    },
+    {
+      "name": "en-AU-DarrenNeural",
+      "gender": "Male",
+      "display_name": "en-AU - en-AU-DarrenNeural (Male)"
+    },
+    {
+      "name": "en-AU-DuncanNeural",
+      "gender": "Male",
+      "display_name": "en-AU - en-AU-DuncanNeural (Male)"
+    },
+    {
+      "name": "en-AU-ElsieNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-ElsieNeural (Female)"
+    },
+    {
+      "name": "en-AU-FreyaNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-FreyaNeural (Female)"
+    },
+    {
+      "name": "en-AU-JoanneNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-JoanneNeural (Female)"
+    },
+    {
+      "name": "en-AU-KenNeural",
+      "gender": "Male",
+      "display_name": "en-AU - en-AU-KenNeural (Male)"
+    },
+    {
+      "name": "en-AU-KimNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-KimNeural (Female)"
+    },
+    {
+      "name": "en-AU-NatashaNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-NatashaNeural (Female)"
+    },
+    {
+      "name": "en-AU-NeilNeural",
+      "gender": "Male",
+      "display_name": "en-AU - en-AU-NeilNeural (Male)"
+    },
+    {
+      "name": "en-AU-TimNeural",
+      "gender": "Male",
+      "display_name": "en-AU - en-AU-TimNeural (Male)"
+    },
+    {
+      "name": "en-AU-TinaNeural",
+      "gender": "Female",
+      "display_name": "en-AU - en-AU-TinaNeural (Female)"
+    },
+    {
+      "name": "en-AU-WilliamMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-AU - en-AU-WilliamMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-AU-WilliamNeural",
+      "gender": "Male",
+      "display_name": "en-AU - en-AU-WilliamNeural (Male)"
+    }
+  ],
+  "en-CA": [
+    {
+      "name": "en-CA-ClaraNeural",
+      "gender": "Female",
+      "display_name": "en-CA - en-CA-ClaraNeural (Female)"
+    },
+    {
+      "name": "en-CA-LiamNeural",
+      "gender": "Male",
+      "display_name": "en-CA - en-CA-LiamNeural (Male)"
+    }
+  ],
+  "en-GB": [
+    {
+      "name": "en-GB-AbbiNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-AbbiNeural (Female)"
+    },
+    {
+      "name": "en-GB-AdaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-AdaMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-GB-AlfieNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-AlfieNeural (Male)"
+    },
+    {
+      "name": "en-GB-BellaNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-BellaNeural (Female)"
+    },
+    {
+      "name": "en-GB-ElliotNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-ElliotNeural (Male)"
+    },
+    {
+      "name": "en-GB-EthanNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-EthanNeural (Male)"
+    },
+    {
+      "name": "en-GB-HollieNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-HollieNeural (Female)"
+    },
+    {
+      "name": "en-GB-LibbyNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-LibbyNeural (Female)"
+    },
+    {
+      "name": "en-GB-MaisieNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-MaisieNeural (Female)"
+    },
+    {
+      "name": "en-GB-MiaNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-MiaNeural (Female)"
+    },
+    {
+      "name": "en-GB-NoahNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-NoahNeural (Male)"
+    },
+    {
+      "name": "en-GB-OliverNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-OliverNeural (Male)"
+    },
+    {
+      "name": "en-GB-OliviaNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-OliviaNeural (Female)"
+    },
+    {
+      "name": "en-GB-OllieMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-OllieMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-GB-RyanNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-RyanNeural (Male)"
+    },
+    {
+      "name": "en-GB-SoniaNeural",
+      "gender": "Female",
+      "display_name": "en-GB - en-GB-SoniaNeural (Female)"
+    },
+    {
+      "name": "en-GB-ThomasNeural",
+      "gender": "Male",
+      "display_name": "en-GB - en-GB-ThomasNeural (Male)"
+    }
+  ],
+  "en-HK": [
+    {
+      "name": "en-HK-SamNeural",
+      "gender": "Male",
+      "display_name": "en-HK - en-HK-SamNeural (Male)"
+    },
+    {
+      "name": "en-HK-YanNeural",
+      "gender": "Female",
+      "display_name": "en-HK - en-HK-YanNeural (Female)"
+    }
+  ],
+  "en-IE": [
+    {
+      "name": "en-IE-ConnorNeural",
+      "gender": "Male",
+      "display_name": "en-IE - en-IE-ConnorNeural (Male)"
+    },
+    {
+      "name": "en-IE-EmilyNeural",
+      "gender": "Female",
+      "display_name": "en-IE - en-IE-EmilyNeural (Female)"
+    }
+  ],
+  "en-IN": [
+    {
+      "name": "en-IN-AaravNeural",
+      "gender": "Male",
+      "display_name": "en-IN - en-IN-AaravNeural (Male)"
+    },
+    {
+      "name": "en-IN-AartiIndicNeural",
+      "gender": "Female",
+      "display_name": "en-IN - en-IN-AartiIndicNeural (Female)"
+    },
+    {
+      "name": "en-IN-AartiNeural",
+      "gender": "Female",
+      "display_name": "en-IN - en-IN-AartiNeural (Female)"
+    },
+    {
+      "name": "en-IN-AashiNeural",
+      "gender": "Female",
+      "display_name": "en-IN - en-IN-AashiNeural (Female)"
+    },
+    {
+      "name": "en-IN-AnanyaNeural",
+      "gender": "Female",
+      "display_name": "en-IN - en-IN-AnanyaNeural (Female)"
+    },
+    {
+      "name": "en-IN-ArjunIndicNeural",
+      "gender": "Male",
+      "display_name": "en-IN - en-IN-ArjunIndicNeural (Male)"
+    },
+    {
+      "name": "en-IN-ArjunNeural",
+      "gender": "Male",
+      "display_name": "en-IN - en-IN-ArjunNeural (Male)"
+    },
+    {
+      "name": "en-IN-KavyaNeural",
+      "gender": "Female",
+      "display_name": "en-IN - en-IN-KavyaNeural (Female)"
+    },
+    {
+      "name": "en-IN-KunalNeural",
+      "gender": "Male",
+      "display_name": "en-IN - en-IN-KunalNeural (Male)"
+    },
+    {
+      "name": "en-IN-NeerjaIndicNeural",
+      "gender": "Female",
+      "display_name": "en-IN - en-IN-NeerjaIndicNeural (Female)"
+    },
+    {
+      "name": "en-IN-NeerjaNeural",
+      "gender": "Female",
+      "display_name": "en-IN - en-IN-NeerjaNeural (Female)"
+    },
+    {
+      "name": "en-IN-PrabhatIndicNeural",
+      "gender": "Male",
+      "display_name": "en-IN - en-IN-PrabhatIndicNeural (Male)"
+    },
+    {
+      "name": "en-IN-PrabhatNeural",
+      "gender": "Male",
+      "display_name": "en-IN - en-IN-PrabhatNeural (Male)"
+    },
+    {
+      "name": "en-IN-RehaanNeural",
+      "gender": "Male",
+      "display_name": "en-IN - en-IN-RehaanNeural (Male)"
+    }
+  ],
+  "en-KE": [
+    {
+      "name": "en-KE-AsiliaNeural",
+      "gender": "Female",
+      "display_name": "en-KE - en-KE-AsiliaNeural (Female)"
+    },
+    {
+      "name": "en-KE-ChilembaNeural",
+      "gender": "Male",
+      "display_name": "en-KE - en-KE-ChilembaNeural (Male)"
+    }
+  ],
+  "en-NG": [
+    {
+      "name": "en-NG-AbeoNeural",
+      "gender": "Male",
+      "display_name": "en-NG - en-NG-AbeoNeural (Male)"
+    },
+    {
+      "name": "en-NG-EzinneNeural",
+      "gender": "Female",
+      "display_name": "en-NG - en-NG-EzinneNeural (Female)"
+    }
+  ],
+  "en-NZ": [
+    {
+      "name": "en-NZ-MitchellNeural",
+      "gender": "Male",
+      "display_name": "en-NZ - en-NZ-MitchellNeural (Male)"
+    },
+    {
+      "name": "en-NZ-MollyNeural",
+      "gender": "Female",
+      "display_name": "en-NZ - en-NZ-MollyNeural (Female)"
+    }
+  ],
+  "en-PH": [
+    {
+      "name": "en-PH-JamesNeural",
+      "gender": "Male",
+      "display_name": "en-PH - en-PH-JamesNeural (Male)"
+    },
+    {
+      "name": "en-PH-RosaNeural",
+      "gender": "Female",
+      "display_name": "en-PH - en-PH-RosaNeural (Female)"
+    }
+  ],
+  "en-SG": [
+    {
+      "name": "en-SG-LunaNeural",
+      "gender": "Female",
+      "display_name": "en-SG - en-SG-LunaNeural (Female)"
+    },
+    {
+      "name": "en-SG-WayneNeural",
+      "gender": "Male",
+      "display_name": "en-SG - en-SG-WayneNeural (Male)"
+    }
+  ],
+  "en-TZ": [
+    {
+      "name": "en-TZ-ElimuNeural",
+      "gender": "Male",
+      "display_name": "en-TZ - en-TZ-ElimuNeural (Male)"
+    },
+    {
+      "name": "en-TZ-ImaniNeural",
+      "gender": "Female",
+      "display_name": "en-TZ - en-TZ-ImaniNeural (Female)"
+    }
+  ],
+  "en-US": [
+    {
+      "name": "en-US-AIGenerate1Neural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-AIGenerate1Neural (Male)"
+    },
+    {
+      "name": "en-US-AIGenerate2Neural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AIGenerate2Neural (Female)"
+    },
+    {
+      "name": "en-US-AdamMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-AdamMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-AlloyTurboMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-AlloyTurboMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-AmandaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AmandaMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-AmberNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AmberNeural (Female)"
+    },
+    {
+      "name": "en-US-AnaNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AnaNeural (Female)"
+    },
+    {
+      "name": "en-US-AndrewMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-AndrewMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-AndrewNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-AndrewNeural (Male)"
+    },
+    {
+      "name": "en-US-AriaNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AriaNeural (Female)"
+    },
+    {
+      "name": "en-US-AshTurboMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-AshTurboMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-AshleyNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AshleyNeural (Female)"
+    },
+    {
+      "name": "en-US-AvaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AvaMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-AvaNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-AvaNeural (Female)"
+    },
+    {
+      "name": "en-US-BlueNeural",
+      "gender": "Neutral",
+      "display_name": "en-US - en-US-BlueNeural (Neutral)"
+    },
+    {
+      "name": "en-US-BrandonMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-BrandonMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-BrandonNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-BrandonNeural (Male)"
+    },
+    {
+      "name": "en-US-BrianMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-BrianMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-BrianNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-BrianNeural (Male)"
+    },
+    {
+      "name": "en-US-ChristopherMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-ChristopherMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-ChristopherNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-ChristopherNeural (Male)"
+    },
+    {
+      "name": "en-US-CoraMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-CoraMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-CoraNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-CoraNeural (Female)"
+    },
+    {
+      "name": "en-US-DavisMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-DavisMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-DavisNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-DavisNeural (Male)"
+    },
+    {
+      "name": "en-US-DerekMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-DerekMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-DustinMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-DustinMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-EchoTurboMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-EchoTurboMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-ElizabethNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-ElizabethNeural (Female)"
+    },
+    {
+      "name": "en-US-EmmaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-EmmaMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-EmmaNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-EmmaNeural (Female)"
+    },
+    {
+      "name": "en-US-EricNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-EricNeural (Male)"
+    },
+    {
+      "name": "en-US-EvelynMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-EvelynMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-FableTurboMultilingualNeural",
+      "gender": "Neutral",
+      "display_name": "en-US - en-US-FableTurboMultilingualNeural (Neutral)"
+    },
+    {
+      "name": "en-US-GuyNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-GuyNeural (Male)"
+    },
+    {
+      "name": "en-US-JacobNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-JacobNeural (Male)"
+    },
+    {
+      "name": "en-US-JaneNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-JaneNeural (Female)"
+    },
+    {
+      "name": "en-US-JasonNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-JasonNeural (Male)"
+    },
+    {
+      "name": "en-US-JennyMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-JennyMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-JennyNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-JennyNeural (Female)"
+    },
+    {
+      "name": "en-US-KaiNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-KaiNeural (Male)"
+    },
+    {
+      "name": "en-US-LewisMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-LewisMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-LolaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-LolaMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-LunaNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-LunaNeural (Female)"
+    },
+    {
+      "name": "en-US-MichelleNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-MichelleNeural (Female)"
+    },
+    {
+      "name": "en-US-MonicaNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-MonicaNeural (Female)"
+    },
+    {
+      "name": "en-US-NancyMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-NancyMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-NancyNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-NancyNeural (Female)"
+    },
+    {
+      "name": "en-US-NovaTurboMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-NovaTurboMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-OnyxTurboMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-OnyxTurboMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-PhoebeMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-PhoebeMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-RogerNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-RogerNeural (Male)"
+    },
+    {
+      "name": "en-US-RyanMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-RyanMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-SamuelMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-SamuelMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-SaraNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-SaraNeural (Female)"
+    },
+    {
+      "name": "en-US-SerenaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-SerenaMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-ShimmerTurboMultilingualNeural",
+      "gender": "Female",
+      "display_name": "en-US - en-US-ShimmerTurboMultilingualNeural (Female)"
+    },
+    {
+      "name": "en-US-SteffanMultilingualNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-SteffanMultilingualNeural (Male)"
+    },
+    {
+      "name": "en-US-SteffanNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-SteffanNeural (Male)"
+    },
+    {
+      "name": "en-US-TonyNeural",
+      "gender": "Male",
+      "display_name": "en-US - en-US-TonyNeural (Male)"
+    }
+  ],
+  "en-ZA": [
+    {
+      "name": "en-ZA-LeahNeural",
+      "gender": "Female",
+      "display_name": "en-ZA - en-ZA-LeahNeural (Female)"
+    },
+    {
+      "name": "en-ZA-LukeNeural",
+      "gender": "Male",
+      "display_name": "en-ZA - en-ZA-LukeNeural (Male)"
+    }
+  ],
+  "es-AR": [
+    {
+      "name": "es-AR-ElenaNeural",
+      "gender": "Female",
+      "display_name": "es-AR - es-AR-ElenaNeural (Female)"
+    },
+    {
+      "name": "es-AR-TomasNeural",
+      "gender": "Male",
+      "display_name": "es-AR - es-AR-TomasNeural (Male)"
+    }
+  ],
+  "es-BO": [
+    {
+      "name": "es-BO-MarceloNeural",
+      "gender": "Male",
+      "display_name": "es-BO - es-BO-MarceloNeural (Male)"
+    },
+    {
+      "name": "es-BO-SofiaNeural",
+      "gender": "Female",
+      "display_name": "es-BO - es-BO-SofiaNeural (Female)"
+    }
+  ],
+  "es-CL": [
+    {
+      "name": "es-CL-CatalinaNeural",
+      "gender": "Female",
+      "display_name": "es-CL - es-CL-CatalinaNeural (Female)"
+    },
+    {
+      "name": "es-CL-LorenzoNeural",
+      "gender": "Male",
+      "display_name": "es-CL - es-CL-LorenzoNeural (Male)"
+    }
+  ],
+  "es-CO": [
+    {
+      "name": "es-CO-GonzaloNeural",
+      "gender": "Male",
+      "display_name": "es-CO - es-CO-GonzaloNeural (Male)"
+    },
+    {
+      "name": "es-CO-SalomeNeural",
+      "gender": "Female",
+      "display_name": "es-CO - es-CO-SalomeNeural (Female)"
+    }
+  ],
+  "es-CR": [
+    {
+      "name": "es-CR-JuanNeural",
+      "gender": "Male",
+      "display_name": "es-CR - es-CR-JuanNeural (Male)"
+    },
+    {
+      "name": "es-CR-MariaNeural",
+      "gender": "Female",
+      "display_name": "es-CR - es-CR-MariaNeural (Female)"
+    }
+  ],
+  "es-CU": [
+    {
+      "name": "es-CU-BelkysNeural",
+      "gender": "Female",
+      "display_name": "es-CU - es-CU-BelkysNeural (Female)"
+    },
+    {
+      "name": "es-CU-ManuelNeural",
+      "gender": "Male",
+      "display_name": "es-CU - es-CU-ManuelNeural (Male)"
+    }
+  ],
+  "es-DO": [
+    {
+      "name": "es-DO-EmilioNeural",
+      "gender": "Male",
+      "display_name": "es-DO - es-DO-EmilioNeural (Male)"
+    },
+    {
+      "name": "es-DO-RamonaNeural",
+      "gender": "Female",
+      "display_name": "es-DO - es-DO-RamonaNeural (Female)"
+    }
+  ],
+  "es-EC": [
+    {
+      "name": "es-EC-AndreaNeural",
+      "gender": "Female",
+      "display_name": "es-EC - es-EC-AndreaNeural (Female)"
+    },
+    {
+      "name": "es-EC-LuisNeural",
+      "gender": "Male",
+      "display_name": "es-EC - es-EC-LuisNeural (Male)"
+    }
+  ],
+  "es-ES": [
+    {
+      "name": "es-ES-AbrilNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-AbrilNeural (Female)"
+    },
+    {
+      "name": "es-ES-AlvaroNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-AlvaroNeural (Male)"
+    },
+    {
+      "name": "es-ES-ArabellaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-ArabellaMultilingualNeural (Female)"
+    },
+    {
+      "name": "es-ES-ArnauNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-ArnauNeural (Male)"
+    },
+    {
+      "name": "es-ES-DarioNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-DarioNeural (Male)"
+    },
+    {
+      "name": "es-ES-EliasNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-EliasNeural (Male)"
+    },
+    {
+      "name": "es-ES-ElviraNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-ElviraNeural (Female)"
+    },
+    {
+      "name": "es-ES-EstrellaNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-EstrellaNeural (Female)"
+    },
+    {
+      "name": "es-ES-IreneNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-IreneNeural (Female)"
+    },
+    {
+      "name": "es-ES-IsidoraMultilingualNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-IsidoraMultilingualNeural (Female)"
+    },
+    {
+      "name": "es-ES-LaiaNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-LaiaNeural (Female)"
+    },
+    {
+      "name": "es-ES-LiaNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-LiaNeural (Female)"
+    },
+    {
+      "name": "es-ES-NilNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-NilNeural (Male)"
+    },
+    {
+      "name": "es-ES-SaulNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-SaulNeural (Male)"
+    },
+    {
+      "name": "es-ES-TeoNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-TeoNeural (Male)"
+    },
+    {
+      "name": "es-ES-TrianaNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-TrianaNeural (Female)"
+    },
+    {
+      "name": "es-ES-TristanMultilingualNeural",
+      "gender": "Male",
+      "display_name": "es-ES - es-ES-TristanMultilingualNeural (Male)"
+    },
+    {
+      "name": "es-ES-VeraNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-VeraNeural (Female)"
+    },
+    {
+      "name": "es-ES-XimenaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-XimenaMultilingualNeural (Female)"
+    },
+    {
+      "name": "es-ES-XimenaNeural",
+      "gender": "Female",
+      "display_name": "es-ES - es-ES-XimenaNeural (Female)"
+    }
+  ],
+  "es-GQ": [
+    {
+      "name": "es-GQ-JavierNeural",
+      "gender": "Male",
+      "display_name": "es-GQ - es-GQ-JavierNeural (Male)"
+    },
+    {
+      "name": "es-GQ-TeresaNeural",
+      "gender": "Female",
+      "display_name": "es-GQ - es-GQ-TeresaNeural (Female)"
+    }
+  ],
+  "es-GT": [
+    {
+      "name": "es-GT-AndresNeural",
+      "gender": "Male",
+      "display_name": "es-GT - es-GT-AndresNeural (Male)"
+    },
+    {
+      "name": "es-GT-MartaNeural",
+      "gender": "Female",
+      "display_name": "es-GT - es-GT-MartaNeural (Female)"
+    }
+  ],
+  "es-HN": [
+    {
+      "name": "es-HN-CarlosNeural",
+      "gender": "Male",
+      "display_name": "es-HN - es-HN-CarlosNeural (Male)"
+    },
+    {
+      "name": "es-HN-KarlaNeural",
+      "gender": "Female",
+      "display_name": "es-HN - es-HN-KarlaNeural (Female)"
+    }
+  ],
+  "es-MX": [
+    {
+      "name": "es-MX-BeatrizNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-BeatrizNeural (Female)"
+    },
+    {
+      "name": "es-MX-CandelaNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-CandelaNeural (Female)"
+    },
+    {
+      "name": "es-MX-CarlotaNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-CarlotaNeural (Female)"
+    },
+    {
+      "name": "es-MX-CecilioNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-CecilioNeural (Male)"
+    },
+    {
+      "name": "es-MX-DaliaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-DaliaMultilingualNeural (Female)"
+    },
+    {
+      "name": "es-MX-DaliaNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-DaliaNeural (Female)"
+    },
+    {
+      "name": "es-MX-GerardoNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-GerardoNeural (Male)"
+    },
+    {
+      "name": "es-MX-JorgeMultilingualNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-JorgeMultilingualNeural (Male)"
+    },
+    {
+      "name": "es-MX-JorgeNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-JorgeNeural (Male)"
+    },
+    {
+      "name": "es-MX-LarissaNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-LarissaNeural (Female)"
+    },
+    {
+      "name": "es-MX-LibertoNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-LibertoNeural (Male)"
+    },
+    {
+      "name": "es-MX-LucianoNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-LucianoNeural (Male)"
+    },
+    {
+      "name": "es-MX-MarinaNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-MarinaNeural (Female)"
+    },
+    {
+      "name": "es-MX-NuriaNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-NuriaNeural (Female)"
+    },
+    {
+      "name": "es-MX-PelayoNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-PelayoNeural (Male)"
+    },
+    {
+      "name": "es-MX-RenataNeural",
+      "gender": "Female",
+      "display_name": "es-MX - es-MX-RenataNeural (Female)"
+    },
+    {
+      "name": "es-MX-YagoNeural",
+      "gender": "Male",
+      "display_name": "es-MX - es-MX-YagoNeural (Male)"
+    }
+  ],
+  "es-NI": [
+    {
+      "name": "es-NI-FedericoNeural",
+      "gender": "Male",
+      "display_name": "es-NI - es-NI-FedericoNeural (Male)"
+    },
+    {
+      "name": "es-NI-YolandaNeural",
+      "gender": "Female",
+      "display_name": "es-NI - es-NI-YolandaNeural (Female)"
+    }
+  ],
+  "es-PA": [
+    {
+      "name": "es-PA-MargaritaNeural",
+      "gender": "Female",
+      "display_name": "es-PA - es-PA-MargaritaNeural (Female)"
+    },
+    {
+      "name": "es-PA-RobertoNeural",
+      "gender": "Male",
+      "display_name": "es-PA - es-PA-RobertoNeural (Male)"
+    }
+  ],
+  "es-PE": [
+    {
+      "name": "es-PE-AlexNeural",
+      "gender": "Male",
+      "display_name": "es-PE - es-PE-AlexNeural (Male)"
+    },
+    {
+      "name": "es-PE-CamilaNeural",
+      "gender": "Female",
+      "display_name": "es-PE - es-PE-CamilaNeural (Female)"
+    }
+  ],
+  "es-PR": [
+    {
+      "name": "es-PR-KarinaNeural",
+      "gender": "Female",
+      "display_name": "es-PR - es-PR-KarinaNeural (Female)"
+    },
+    {
+      "name": "es-PR-VictorNeural",
+      "gender": "Male",
+      "display_name": "es-PR - es-PR-VictorNeural (Male)"
+    }
+  ],
+  "es-PY": [
+    {
+      "name": "es-PY-MarioNeural",
+      "gender": "Male",
+      "display_name": "es-PY - es-PY-MarioNeural (Male)"
+    },
+    {
+      "name": "es-PY-TaniaNeural",
+      "gender": "Female",
+      "display_name": "es-PY - es-PY-TaniaNeural (Female)"
+    }
+  ],
+  "es-SV": [
+    {
+      "name": "es-SV-LorenaNeural",
+      "gender": "Female",
+      "display_name": "es-SV - es-SV-LorenaNeural (Female)"
+    },
+    {
+      "name": "es-SV-RodrigoNeural",
+      "gender": "Male",
+      "display_name": "es-SV - es-SV-RodrigoNeural (Male)"
+    }
+  ],
+  "es-US": [
+    {
+      "name": "es-US-AlonsoNeural",
+      "gender": "Male",
+      "display_name": "es-US - es-US-AlonsoNeural (Male)"
+    },
+    {
+      "name": "es-US-PalomaNeural",
+      "gender": "Female",
+      "display_name": "es-US - es-US-PalomaNeural (Female)"
+    }
+  ],
+  "es-UY": [
+    {
+      "name": "es-UY-MateoNeural",
+      "gender": "Male",
+      "display_name": "es-UY - es-UY-MateoNeural (Male)"
+    },
+    {
+      "name": "es-UY-ValentinaNeural",
+      "gender": "Female",
+      "display_name": "es-UY - es-UY-ValentinaNeural (Female)"
+    }
+  ],
+  "es-VE": [
+    {
+      "name": "es-VE-PaolaNeural",
+      "gender": "Female",
+      "display_name": "es-VE - es-VE-PaolaNeural (Female)"
+    },
+    {
+      "name": "es-VE-SebastianNeural",
+      "gender": "Male",
+      "display_name": "es-VE - es-VE-SebastianNeural (Male)"
+    }
+  ],
+  "et-EE": [
+    {
+      "name": "et-EE-AnuNeural",
+      "gender": "Female",
+      "display_name": "et-EE - et-EE-AnuNeural (Female)"
+    },
+    {
+      "name": "et-EE-KertNeural",
+      "gender": "Male",
+      "display_name": "et-EE - et-EE-KertNeural (Male)"
+    }
+  ],
+  "eu-ES": [
+    {
+      "name": "eu-ES-AinhoaNeural",
+      "gender": "Female",
+      "display_name": "eu-ES - eu-ES-AinhoaNeural (Female)"
+    },
+    {
+      "name": "eu-ES-AnderNeural",
+      "gender": "Male",
+      "display_name": "eu-ES - eu-ES-AnderNeural (Male)"
+    }
+  ],
+  "fa-IR": [
+    {
+      "name": "fa-IR-DilaraNeural",
+      "gender": "Female",
+      "display_name": "fa-IR - fa-IR-DilaraNeural (Female)"
+    },
+    {
+      "name": "fa-IR-FaridNeural",
+      "gender": "Male",
+      "display_name": "fa-IR - fa-IR-FaridNeural (Male)"
+    }
+  ],
+  "fi-FI": [
+    {
+      "name": "fi-FI-HarriNeural",
+      "gender": "Male",
+      "display_name": "fi-FI - fi-FI-HarriNeural (Male)"
+    },
+    {
+      "name": "fi-FI-NooraNeural",
+      "gender": "Female",
+      "display_name": "fi-FI - fi-FI-NooraNeural (Female)"
+    },
+    {
+      "name": "fi-FI-SelmaNeural",
+      "gender": "Female",
+      "display_name": "fi-FI - fi-FI-SelmaNeural (Female)"
+    }
+  ],
+  "fil-PH": [
+    {
+      "name": "fil-PH-AngeloNeural",
+      "gender": "Male",
+      "display_name": "fil-PH - fil-PH-AngeloNeural (Male)"
+    },
+    {
+      "name": "fil-PH-BlessicaNeural",
+      "gender": "Female",
+      "display_name": "fil-PH - fil-PH-BlessicaNeural (Female)"
+    }
+  ],
+  "fr-BE": [
+    {
+      "name": "fr-BE-CharlineNeural",
+      "gender": "Female",
+      "display_name": "fr-BE - fr-BE-CharlineNeural (Female)"
+    },
+    {
+      "name": "fr-BE-GerardNeural",
+      "gender": "Male",
+      "display_name": "fr-BE - fr-BE-GerardNeural (Male)"
+    }
+  ],
+  "fr-CA": [
+    {
+      "name": "fr-CA-AntoineNeural",
+      "gender": "Male",
+      "display_name": "fr-CA - fr-CA-AntoineNeural (Male)"
+    },
+    {
+      "name": "fr-CA-JeanNeural",
+      "gender": "Male",
+      "display_name": "fr-CA - fr-CA-JeanNeural (Male)"
+    },
+    {
+      "name": "fr-CA-SylvieNeural",
+      "gender": "Female",
+      "display_name": "fr-CA - fr-CA-SylvieNeural (Female)"
+    },
+    {
+      "name": "fr-CA-ThierryNeural",
+      "gender": "Male",
+      "display_name": "fr-CA - fr-CA-ThierryNeural (Male)"
+    }
+  ],
+  "fr-CH": [
+    {
+      "name": "fr-CH-ArianeNeural",
+      "gender": "Female",
+      "display_name": "fr-CH - fr-CH-ArianeNeural (Female)"
+    },
+    {
+      "name": "fr-CH-FabriceNeural",
+      "gender": "Male",
+      "display_name": "fr-CH - fr-CH-FabriceNeural (Male)"
+    }
+  ],
+  "fr-FR": [
+    {
+      "name": "fr-FR-AlainNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-AlainNeural (Male)"
+    },
+    {
+      "name": "fr-FR-BrigitteNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-BrigitteNeural (Female)"
+    },
+    {
+      "name": "fr-FR-CelesteNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-CelesteNeural (Female)"
+    },
+    {
+      "name": "fr-FR-ClaudeNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-ClaudeNeural (Male)"
+    },
+    {
+      "name": "fr-FR-CoralieNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-CoralieNeural (Female)"
+    },
+    {
+      "name": "fr-FR-DeniseNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-DeniseNeural (Female)"
+    },
+    {
+      "name": "fr-FR-EloiseNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-EloiseNeural (Female)"
+    },
+    {
+      "name": "fr-FR-HenriNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-HenriNeural (Male)"
+    },
+    {
+      "name": "fr-FR-JacquelineNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-JacquelineNeural (Female)"
+    },
+    {
+      "name": "fr-FR-JeromeNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-JeromeNeural (Male)"
+    },
+    {
+      "name": "fr-FR-JosephineNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-JosephineNeural (Female)"
+    },
+    {
+      "name": "fr-FR-LucienMultilingualNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-LucienMultilingualNeural (Male)"
+    },
+    {
+      "name": "fr-FR-MauriceNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-MauriceNeural (Male)"
+    },
+    {
+      "name": "fr-FR-RemyMultilingualNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-RemyMultilingualNeural (Male)"
+    },
+    {
+      "name": "fr-FR-VivienneMultilingualNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-VivienneMultilingualNeural (Female)"
+    },
+    {
+      "name": "fr-FR-YvesNeural",
+      "gender": "Male",
+      "display_name": "fr-FR - fr-FR-YvesNeural (Male)"
+    },
+    {
+      "name": "fr-FR-YvetteNeural",
+      "gender": "Female",
+      "display_name": "fr-FR - fr-FR-YvetteNeural (Female)"
+    }
+  ],
+  "ga-IE": [
+    {
+      "name": "ga-IE-ColmNeural",
+      "gender": "Male",
+      "display_name": "ga-IE - ga-IE-ColmNeural (Male)"
+    },
+    {
+      "name": "ga-IE-OrlaNeural",
+      "gender": "Female",
+      "display_name": "ga-IE - ga-IE-OrlaNeural (Female)"
+    }
+  ],
+  "gl-ES": [
+    {
+      "name": "gl-ES-RoiNeural",
+      "gender": "Male",
+      "display_name": "gl-ES - gl-ES-RoiNeural (Male)"
+    },
+    {
+      "name": "gl-ES-SabelaNeural",
+      "gender": "Female",
+      "display_name": "gl-ES - gl-ES-SabelaNeural (Female)"
+    }
+  ],
+  "gu-IN": [
+    {
+      "name": "gu-IN-DhwaniNeural",
+      "gender": "Female",
+      "display_name": "gu-IN - gu-IN-DhwaniNeural (Female)"
+    },
+    {
+      "name": "gu-IN-NiranjanNeural",
+      "gender": "Male",
+      "display_name": "gu-IN - gu-IN-NiranjanNeural (Male)"
+    }
+  ],
+  "he-IL": [
+    {
+      "name": "he-IL-AvriNeural",
+      "gender": "Male",
+      "display_name": "he-IL - he-IL-AvriNeural (Male)"
+    },
+    {
+      "name": "he-IL-HilaNeural",
+      "gender": "Female",
+      "display_name": "he-IL - he-IL-HilaNeural (Female)"
+    }
+  ],
+  "hi-IN": [
+    {
+      "name": "hi-IN-AaravNeural",
+      "gender": "Male",
+      "display_name": "hi-IN - hi-IN-AaravNeural (Male)"
+    },
+    {
+      "name": "hi-IN-AartiNeural",
+      "gender": "Female",
+      "display_name": "hi-IN - hi-IN-AartiNeural (Female)"
+    },
+    {
+      "name": "hi-IN-AnanyaNeural",
+      "gender": "Female",
+      "display_name": "hi-IN - hi-IN-AnanyaNeural (Female)"
+    },
+    {
+      "name": "hi-IN-ArjunNeural",
+      "gender": "Male",
+      "display_name": "hi-IN - hi-IN-ArjunNeural (Male)"
+    },
+    {
+      "name": "hi-IN-KavyaNeural",
+      "gender": "Female",
+      "display_name": "hi-IN - hi-IN-KavyaNeural (Female)"
+    },
+    {
+      "name": "hi-IN-KunalNeural",
+      "gender": "Male",
+      "display_name": "hi-IN - hi-IN-KunalNeural (Male)"
+    },
+    {
+      "name": "hi-IN-MadhurNeural",
+      "gender": "Male",
+      "display_name": "hi-IN - hi-IN-MadhurNeural (Male)"
+    },
+    {
+      "name": "hi-IN-RehaanNeural",
+      "gender": "Male",
+      "display_name": "hi-IN - hi-IN-RehaanNeural (Male)"
+    },
+    {
+      "name": "hi-IN-SwaraNeural",
+      "gender": "Female",
+      "display_name": "hi-IN - hi-IN-SwaraNeural (Female)"
+    }
+  ],
+  "hr-HR": [
+    {
+      "name": "hr-HR-GabrijelaNeural",
+      "gender": "Female",
+      "display_name": "hr-HR - hr-HR-GabrijelaNeural (Female)"
+    },
+    {
+      "name": "hr-HR-SreckoNeural",
+      "gender": "Male",
+      "display_name": "hr-HR - hr-HR-SreckoNeural (Male)"
+    }
+  ],
+  "hu-HU": [
+    {
+      "name": "hu-HU-NoemiNeural",
+      "gender": "Female",
+      "display_name": "hu-HU - hu-HU-NoemiNeural (Female)"
+    },
+    {
+      "name": "hu-HU-TamasNeural",
+      "gender": "Male",
+      "display_name": "hu-HU - hu-HU-TamasNeural (Male)"
+    }
+  ],
+  "hy-AM": [
+    {
+      "name": "hy-AM-AnahitNeural",
+      "gender": "Female",
+      "display_name": "hy-AM - hy-AM-AnahitNeural (Female)"
+    },
+    {
+      "name": "hy-AM-HaykNeural",
+      "gender": "Male",
+      "display_name": "hy-AM - hy-AM-HaykNeural (Male)"
+    }
+  ],
+  "id-ID": [
+    {
+      "name": "id-ID-ArdiNeural",
+      "gender": "Male",
+      "display_name": "id-ID - id-ID-ArdiNeural (Male)"
+    },
+    {
+      "name": "id-ID-GadisNeural",
+      "gender": "Female",
+      "display_name": "id-ID - id-ID-GadisNeural (Female)"
+    }
+  ],
+  "is-IS": [
+    {
+      "name": "is-IS-GudrunNeural",
+      "gender": "Female",
+      "display_name": "is-IS - is-IS-GudrunNeural (Female)"
+    },
+    {
+      "name": "is-IS-GunnarNeural",
+      "gender": "Male",
+      "display_name": "is-IS - is-IS-GunnarNeural (Male)"
+    }
+  ],
+  "it-IT": [
+    {
+      "name": "it-IT-AlessioMultilingualNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-AlessioMultilingualNeural (Male)"
+    },
+    {
+      "name": "it-IT-BenignoNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-BenignoNeural (Male)"
+    },
+    {
+      "name": "it-IT-CalimeroNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-CalimeroNeural (Male)"
+    },
+    {
+      "name": "it-IT-CataldoNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-CataldoNeural (Male)"
+    },
+    {
+      "name": "it-IT-DiegoNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-DiegoNeural (Male)"
+    },
+    {
+      "name": "it-IT-ElsaNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-ElsaNeural (Female)"
+    },
+    {
+      "name": "it-IT-FabiolaNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-FabiolaNeural (Female)"
+    },
+    {
+      "name": "it-IT-FiammaNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-FiammaNeural (Female)"
+    },
+    {
+      "name": "it-IT-GianniNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-GianniNeural (Male)"
+    },
+    {
+      "name": "it-IT-GiuseppeMultilingualNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-GiuseppeMultilingualNeural (Male)"
+    },
+    {
+      "name": "it-IT-GiuseppeNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-GiuseppeNeural (Male)"
+    },
+    {
+      "name": "it-IT-ImeldaNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-ImeldaNeural (Female)"
+    },
+    {
+      "name": "it-IT-IrmaNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-IrmaNeural (Female)"
+    },
+    {
+      "name": "it-IT-IsabellaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-IsabellaMultilingualNeural (Female)"
+    },
+    {
+      "name": "it-IT-IsabellaNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-IsabellaNeural (Female)"
+    },
+    {
+      "name": "it-IT-LisandroNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-LisandroNeural (Male)"
+    },
+    {
+      "name": "it-IT-MarcelloMultilingualNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-MarcelloMultilingualNeural (Male)"
+    },
+    {
+      "name": "it-IT-PalmiraNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-PalmiraNeural (Female)"
+    },
+    {
+      "name": "it-IT-PierinaNeural",
+      "gender": "Female",
+      "display_name": "it-IT - it-IT-PierinaNeural (Female)"
+    },
+    {
+      "name": "it-IT-RinaldoNeural",
+      "gender": "Male",
+      "display_name": "it-IT - it-IT-RinaldoNeural (Male)"
+    }
+  ],
+  "iu-Cans-CA": [
+    {
+      "name": "iu-Cans-CA-SiqiniqNeural",
+      "gender": "Female",
+      "display_name": "iu-Cans-CA - iu-Cans-CA-SiqiniqNeural (Female)"
+    },
+    {
+      "name": "iu-Cans-CA-TaqqiqNeural",
+      "gender": "Male",
+      "display_name": "iu-Cans-CA - iu-Cans-CA-TaqqiqNeural (Male)"
+    }
+  ],
+  "iu-Latn-CA": [
+    {
+      "name": "iu-Latn-CA-SiqiniqNeural",
+      "gender": "Female",
+      "display_name": "iu-Latn-CA - iu-Latn-CA-SiqiniqNeural (Female)"
+    },
+    {
+      "name": "iu-Latn-CA-TaqqiqNeural",
+      "gender": "Male",
+      "display_name": "iu-Latn-CA - iu-Latn-CA-TaqqiqNeural (Male)"
+    }
+  ],
+  "ja-JP": [
+    {
+      "name": "ja-JP-AoiNeural",
+      "gender": "Female",
+      "display_name": "ja-JP - ja-JP-AoiNeural (Female)"
+    },
+    {
+      "name": "ja-JP-DaichiNeural",
+      "gender": "Male",
+      "display_name": "ja-JP - ja-JP-DaichiNeural (Male)"
+    },
+    {
+      "name": "ja-JP-KeitaNeural",
+      "gender": "Male",
+      "display_name": "ja-JP - ja-JP-KeitaNeural (Male)"
+    },
+    {
+      "name": "ja-JP-MasaruMultilingualNeural",
+      "gender": "Male",
+      "display_name": "ja-JP - ja-JP-MasaruMultilingualNeural (Male)"
+    },
+    {
+      "name": "ja-JP-MayuNeural",
+      "gender": "Female",
+      "display_name": "ja-JP - ja-JP-MayuNeural (Female)"
+    },
+    {
+      "name": "ja-JP-NanamiNeural",
+      "gender": "Female",
+      "display_name": "ja-JP - ja-JP-NanamiNeural (Female)"
+    },
+    {
+      "name": "ja-JP-NaokiNeural",
+      "gender": "Male",
+      "display_name": "ja-JP - ja-JP-NaokiNeural (Male)"
+    },
+    {
+      "name": "ja-JP-ShioriNeural",
+      "gender": "Female",
+      "display_name": "ja-JP - ja-JP-ShioriNeural (Female)"
+    }
+  ],
+  "jv-ID": [
+    {
+      "name": "jv-ID-DimasNeural",
+      "gender": "Male",
+      "display_name": "jv-ID - jv-ID-DimasNeural (Male)"
+    },
+    {
+      "name": "jv-ID-SitiNeural",
+      "gender": "Female",
+      "display_name": "jv-ID - jv-ID-SitiNeural (Female)"
+    }
+  ],
+  "ka-GE": [
+    {
+      "name": "ka-GE-EkaNeural",
+      "gender": "Female",
+      "display_name": "ka-GE - ka-GE-EkaNeural (Female)"
+    },
+    {
+      "name": "ka-GE-GiorgiNeural",
+      "gender": "Male",
+      "display_name": "ka-GE - ka-GE-GiorgiNeural (Male)"
+    }
+  ],
+  "kk-KZ": [
+    {
+      "name": "kk-KZ-AigulNeural",
+      "gender": "Female",
+      "display_name": "kk-KZ - kk-KZ-AigulNeural (Female)"
+    },
+    {
+      "name": "kk-KZ-DauletNeural",
+      "gender": "Male",
+      "display_name": "kk-KZ - kk-KZ-DauletNeural (Male)"
+    }
+  ],
+  "km-KH": [
+    {
+      "name": "km-KH-PisethNeural",
+      "gender": "Male",
+      "display_name": "km-KH - km-KH-PisethNeural (Male)"
+    },
+    {
+      "name": "km-KH-SreymomNeural",
+      "gender": "Female",
+      "display_name": "km-KH - km-KH-SreymomNeural (Female)"
+    }
+  ],
+  "kn-IN": [
+    {
+      "name": "kn-IN-GaganNeural",
+      "gender": "Male",
+      "display_name": "kn-IN - kn-IN-GaganNeural (Male)"
+    },
+    {
+      "name": "kn-IN-SapnaNeural",
+      "gender": "Female",
+      "display_name": "kn-IN - kn-IN-SapnaNeural (Female)"
+    }
+  ],
+  "ko-KR": [
+    {
+      "name": "ko-KR-BongJinNeural",
+      "gender": "Male",
+      "display_name": "ko-KR - ko-KR-BongJinNeural (Male)"
+    },
+    {
+      "name": "ko-KR-GookMinNeural",
+      "gender": "Male",
+      "display_name": "ko-KR - ko-KR-GookMinNeural (Male)"
+    },
+    {
+      "name": "ko-KR-HyunsuMultilingualNeural",
+      "gender": "Male",
+      "display_name": "ko-KR - ko-KR-HyunsuMultilingualNeural (Male)"
+    },
+    {
+      "name": "ko-KR-HyunsuNeural",
+      "gender": "Male",
+      "display_name": "ko-KR - ko-KR-HyunsuNeural (Male)"
+    },
+    {
+      "name": "ko-KR-InJoonNeural",
+      "gender": "Male",
+      "display_name": "ko-KR - ko-KR-InJoonNeural (Male)"
+    },
+    {
+      "name": "ko-KR-JiMinNeural",
+      "gender": "Female",
+      "display_name": "ko-KR - ko-KR-JiMinNeural (Female)"
+    },
+    {
+      "name": "ko-KR-SeoHyeonNeural",
+      "gender": "Female",
+      "display_name": "ko-KR - ko-KR-SeoHyeonNeural (Female)"
+    },
+    {
+      "name": "ko-KR-SoonBokNeural",
+      "gender": "Female",
+      "display_name": "ko-KR - ko-KR-SoonBokNeural (Female)"
+    },
+    {
+      "name": "ko-KR-SunHiNeural",
+      "gender": "Female",
+      "display_name": "ko-KR - ko-KR-SunHiNeural (Female)"
+    },
+    {
+      "name": "ko-KR-YuJinNeural",
+      "gender": "Female",
+      "display_name": "ko-KR - ko-KR-YuJinNeural (Female)"
+    }
+  ],
+  "lo-LA": [
+    {
+      "name": "lo-LA-ChanthavongNeural",
+      "gender": "Male",
+      "display_name": "lo-LA - lo-LA-ChanthavongNeural (Male)"
+    },
+    {
+      "name": "lo-LA-KeomanyNeural",
+      "gender": "Female",
+      "display_name": "lo-LA - lo-LA-KeomanyNeural (Female)"
+    }
+  ],
+  "lt-LT": [
+    {
+      "name": "lt-LT-LeonasNeural",
+      "gender": "Male",
+      "display_name": "lt-LT - lt-LT-LeonasNeural (Male)"
+    },
+    {
+      "name": "lt-LT-OnaNeural",
+      "gender": "Female",
+      "display_name": "lt-LT - lt-LT-OnaNeural (Female)"
+    }
+  ],
+  "lv-LV": [
+    {
+      "name": "lv-LV-EveritaNeural",
+      "gender": "Female",
+      "display_name": "lv-LV - lv-LV-EveritaNeural (Female)"
+    },
+    {
+      "name": "lv-LV-NilsNeural",
+      "gender": "Male",
+      "display_name": "lv-LV - lv-LV-NilsNeural (Male)"
+    }
+  ],
+  "mk-MK": [
+    {
+      "name": "mk-MK-AleksandarNeural",
+      "gender": "Male",
+      "display_name": "mk-MK - mk-MK-AleksandarNeural (Male)"
+    },
+    {
+      "name": "mk-MK-MarijaNeural",
+      "gender": "Female",
+      "display_name": "mk-MK - mk-MK-MarijaNeural (Female)"
+    }
+  ],
+  "ml-IN": [
+    {
+      "name": "ml-IN-MidhunNeural",
+      "gender": "Male",
+      "display_name": "ml-IN - ml-IN-MidhunNeural (Male)"
+    },
+    {
+      "name": "ml-IN-SobhanaNeural",
+      "gender": "Female",
+      "display_name": "ml-IN - ml-IN-SobhanaNeural (Female)"
+    }
+  ],
+  "mn-MN": [
+    {
+      "name": "mn-MN-BataaNeural",
+      "gender": "Male",
+      "display_name": "mn-MN - mn-MN-BataaNeural (Male)"
+    },
+    {
+      "name": "mn-MN-YesuiNeural",
+      "gender": "Female",
+      "display_name": "mn-MN - mn-MN-YesuiNeural (Female)"
+    }
+  ],
+  "mr-IN": [
+    {
+      "name": "mr-IN-AarohiNeural",
+      "gender": "Female",
+      "display_name": "mr-IN - mr-IN-AarohiNeural (Female)"
+    },
+    {
+      "name": "mr-IN-ManoharNeural",
+      "gender": "Male",
+      "display_name": "mr-IN - mr-IN-ManoharNeural (Male)"
+    }
+  ],
+  "ms-MY": [
+    {
+      "name": "ms-MY-OsmanNeural",
+      "gender": "Male",
+      "display_name": "ms-MY - ms-MY-OsmanNeural (Male)"
+    },
+    {
+      "name": "ms-MY-YasminNeural",
+      "gender": "Female",
+      "display_name": "ms-MY - ms-MY-YasminNeural (Female)"
+    }
+  ],
+  "mt-MT": [
+    {
+      "name": "mt-MT-GraceNeural",
+      "gender": "Female",
+      "display_name": "mt-MT - mt-MT-GraceNeural (Female)"
+    },
+    {
+      "name": "mt-MT-JosephNeural",
+      "gender": "Male",
+      "display_name": "mt-MT - mt-MT-JosephNeural (Male)"
+    }
+  ],
+  "my-MM": [
+    {
+      "name": "my-MM-NilarNeural",
+      "gender": "Female",
+      "display_name": "my-MM - my-MM-NilarNeural (Female)"
+    },
+    {
+      "name": "my-MM-ThihaNeural",
+      "gender": "Male",
+      "display_name": "my-MM - my-MM-ThihaNeural (Male)"
+    }
+  ],
+  "nb-NO": [
+    {
+      "name": "nb-NO-FinnNeural",
+      "gender": "Male",
+      "display_name": "nb-NO - nb-NO-FinnNeural (Male)"
+    },
+    {
+      "name": "nb-NO-IselinNeural",
+      "gender": "Female",
+      "display_name": "nb-NO - nb-NO-IselinNeural (Female)"
+    },
+    {
+      "name": "nb-NO-PernilleNeural",
+      "gender": "Female",
+      "display_name": "nb-NO - nb-NO-PernilleNeural (Female)"
+    }
+  ],
+  "ne-NP": [
+    {
+      "name": "ne-NP-HemkalaNeural",
+      "gender": "Female",
+      "display_name": "ne-NP - ne-NP-HemkalaNeural (Female)"
+    },
+    {
+      "name": "ne-NP-SagarNeural",
+      "gender": "Male",
+      "display_name": "ne-NP - ne-NP-SagarNeural (Male)"
+    }
+  ],
+  "nl-BE": [
+    {
+      "name": "nl-BE-ArnaudNeural",
+      "gender": "Male",
+      "display_name": "nl-BE - nl-BE-ArnaudNeural (Male)"
+    },
+    {
+      "name": "nl-BE-DenaNeural",
+      "gender": "Female",
+      "display_name": "nl-BE - nl-BE-DenaNeural (Female)"
+    }
+  ],
+  "nl-NL": [
+    {
+      "name": "nl-NL-ColetteNeural",
+      "gender": "Female",
+      "display_name": "nl-NL - nl-NL-ColetteNeural (Female)"
+    },
+    {
+      "name": "nl-NL-FennaNeural",
+      "gender": "Female",
+      "display_name": "nl-NL - nl-NL-FennaNeural (Female)"
+    },
+    {
+      "name": "nl-NL-MaartenNeural",
+      "gender": "Male",
+      "display_name": "nl-NL - nl-NL-MaartenNeural (Male)"
+    }
+  ],
+  "or-IN": [
+    {
+      "name": "or-IN-SubhasiniNeural",
+      "gender": "Female",
+      "display_name": "or-IN - or-IN-SubhasiniNeural (Female)"
+    },
+    {
+      "name": "or-IN-SukantNeural",
+      "gender": "Male",
+      "display_name": "or-IN - or-IN-SukantNeural (Male)"
+    }
+  ],
+  "pa-IN": [
+    {
+      "name": "pa-IN-OjasNeural",
+      "gender": "Male",
+      "display_name": "pa-IN - pa-IN-OjasNeural (Male)"
+    },
+    {
+      "name": "pa-IN-VaaniNeural",
+      "gender": "Female",
+      "display_name": "pa-IN - pa-IN-VaaniNeural (Female)"
+    }
+  ],
+  "pl-PL": [
+    {
+      "name": "pl-PL-AgnieszkaNeural",
+      "gender": "Female",
+      "display_name": "pl-PL - pl-PL-AgnieszkaNeural (Female)"
+    },
+    {
+      "name": "pl-PL-MarekNeural",
+      "gender": "Male",
+      "display_name": "pl-PL - pl-PL-MarekNeural (Male)"
+    },
+    {
+      "name": "pl-PL-ZofiaNeural",
+      "gender": "Female",
+      "display_name": "pl-PL - pl-PL-ZofiaNeural (Female)"
+    }
+  ],
+  "ps-AF": [
+    {
+      "name": "ps-AF-GulNawazNeural",
+      "gender": "Male",
+      "display_name": "ps-AF - ps-AF-GulNawazNeural (Male)"
+    },
+    {
+      "name": "ps-AF-LatifaNeural",
+      "gender": "Female",
+      "display_name": "ps-AF - ps-AF-LatifaNeural (Female)"
+    }
+  ],
+  "pt-BR": [
+    {
+      "name": "pt-BR-AntonioNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-AntonioNeural (Male)"
+    },
+    {
+      "name": "pt-BR-BrendaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-BrendaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-DonatoNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-DonatoNeural (Male)"
+    },
+    {
+      "name": "pt-BR-ElzaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-ElzaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-FabioNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-FabioNeural (Male)"
+    },
+    {
+      "name": "pt-BR-FranciscaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-FranciscaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-GiovannaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-GiovannaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-HumbertoNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-HumbertoNeural (Male)"
+    },
+    {
+      "name": "pt-BR-JulioNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-JulioNeural (Male)"
+    },
+    {
+      "name": "pt-BR-LeilaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-LeilaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-LeticiaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-LeticiaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-MacerioMultilingualNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-MacerioMultilingualNeural (Male)"
+    },
+    {
+      "name": "pt-BR-ManuelaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-ManuelaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-NicolauNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-NicolauNeural (Male)"
+    },
+    {
+      "name": "pt-BR-ThalitaMultilingualNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-ThalitaMultilingualNeural (Female)"
+    },
+    {
+      "name": "pt-BR-ThalitaNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-ThalitaNeural (Female)"
+    },
+    {
+      "name": "pt-BR-ValerioNeural",
+      "gender": "Male",
+      "display_name": "pt-BR - pt-BR-ValerioNeural (Male)"
+    },
+    {
+      "name": "pt-BR-YaraNeural",
+      "gender": "Female",
+      "display_name": "pt-BR - pt-BR-YaraNeural (Female)"
+    }
+  ],
+  "pt-PT": [
+    {
+      "name": "pt-PT-DuarteNeural",
+      "gender": "Male",
+      "display_name": "pt-PT - pt-PT-DuarteNeural (Male)"
+    },
+    {
+      "name": "pt-PT-FernandaNeural",
+      "gender": "Female",
+      "display_name": "pt-PT - pt-PT-FernandaNeural (Female)"
+    },
+    {
+      "name": "pt-PT-RaquelNeural",
+      "gender": "Female",
+      "display_name": "pt-PT - pt-PT-RaquelNeural (Female)"
+    }
+  ],
+  "ro-RO": [
+    {
+      "name": "ro-RO-AlinaNeural",
+      "gender": "Female",
+      "display_name": "ro-RO - ro-RO-AlinaNeural (Female)"
+    },
+    {
+      "name": "ro-RO-EmilNeural",
+      "gender": "Male",
+      "display_name": "ro-RO - ro-RO-EmilNeural (Male)"
+    }
+  ],
+  "ru-RU": [
+    {
+      "name": "ru-RU-DariyaNeural",
+      "gender": "Female",
+      "display_name": "ru-RU - ru-RU-DariyaNeural (Female)"
+    },
+    {
+      "name": "ru-RU-DmitryNeural",
+      "gender": "Male",
+      "display_name": "ru-RU - ru-RU-DmitryNeural (Male)"
+    },
+    {
+      "name": "ru-RU-SvetlanaNeural",
+      "gender": "Female",
+      "display_name": "ru-RU - ru-RU-SvetlanaNeural (Female)"
+    }
+  ],
+  "si-LK": [
+    {
+      "name": "si-LK-SameeraNeural",
+      "gender": "Male",
+      "display_name": "si-LK - si-LK-SameeraNeural (Male)"
+    },
+    {
+      "name": "si-LK-ThiliniNeural",
+      "gender": "Female",
+      "display_name": "si-LK - si-LK-ThiliniNeural (Female)"
+    }
+  ],
+  "sk-SK": [
+    {
+      "name": "sk-SK-LukasNeural",
+      "gender": "Male",
+      "display_name": "sk-SK - sk-SK-LukasNeural (Male)"
+    },
+    {
+      "name": "sk-SK-ViktoriaNeural",
+      "gender": "Female",
+      "display_name": "sk-SK - sk-SK-ViktoriaNeural (Female)"
+    }
+  ],
+  "sl-SI": [
+    {
+      "name": "sl-SI-PetraNeural",
+      "gender": "Female",
+      "display_name": "sl-SI - sl-SI-PetraNeural (Female)"
+    },
+    {
+      "name": "sl-SI-RokNeural",
+      "gender": "Male",
+      "display_name": "sl-SI - sl-SI-RokNeural (Male)"
+    }
+  ],
+  "so-SO": [
+    {
+      "name": "so-SO-MuuseNeural",
+      "gender": "Male",
+      "display_name": "so-SO - so-SO-MuuseNeural (Male)"
+    },
+    {
+      "name": "so-SO-UbaxNeural",
+      "gender": "Female",
+      "display_name": "so-SO - so-SO-UbaxNeural (Female)"
+    }
+  ],
+  "sq-AL": [
+    {
+      "name": "sq-AL-AnilaNeural",
+      "gender": "Female",
+      "display_name": "sq-AL - sq-AL-AnilaNeural (Female)"
+    },
+    {
+      "name": "sq-AL-IlirNeural",
+      "gender": "Male",
+      "display_name": "sq-AL - sq-AL-IlirNeural (Male)"
+    }
+  ],
+  "sr-Latn-RS": [
+    {
+      "name": "sr-Latn-RS-NicholasNeural",
+      "gender": "Male",
+      "display_name": "sr-Latn-RS - sr-Latn-RS-NicholasNeural (Male)"
+    },
+    {
+      "name": "sr-Latn-RS-SophieNeural",
+      "gender": "Female",
+      "display_name": "sr-Latn-RS - sr-Latn-RS-SophieNeural (Female)"
+    }
+  ],
+  "sr-RS": [
+    {
+      "name": "sr-RS-NicholasNeural",
+      "gender": "Male",
+      "display_name": "sr-RS - sr-RS-NicholasNeural (Male)"
+    },
+    {
+      "name": "sr-RS-SophieNeural",
+      "gender": "Female",
+      "display_name": "sr-RS - sr-RS-SophieNeural (Female)"
+    }
+  ],
+  "su-ID": [
+    {
+      "name": "su-ID-JajangNeural",
+      "gender": "Male",
+      "display_name": "su-ID - su-ID-JajangNeural (Male)"
+    },
+    {
+      "name": "su-ID-TutiNeural",
+      "gender": "Female",
+      "display_name": "su-ID - su-ID-TutiNeural (Female)"
+    }
+  ],
+  "sv-SE": [
+    {
+      "name": "sv-SE-HilleviNeural",
+      "gender": "Female",
+      "display_name": "sv-SE - sv-SE-HilleviNeural (Female)"
+    },
+    {
+      "name": "sv-SE-MattiasNeural",
+      "gender": "Male",
+      "display_name": "sv-SE - sv-SE-MattiasNeural (Male)"
+    },
+    {
+      "name": "sv-SE-SofieNeural",
+      "gender": "Female",
+      "display_name": "sv-SE - sv-SE-SofieNeural (Female)"
+    }
+  ],
+  "sw-KE": [
+    {
+      "name": "sw-KE-RafikiNeural",
+      "gender": "Male",
+      "display_name": "sw-KE - sw-KE-RafikiNeural (Male)"
+    },
+    {
+      "name": "sw-KE-ZuriNeural",
+      "gender": "Female",
+      "display_name": "sw-KE - sw-KE-ZuriNeural (Female)"
+    }
+  ],
+  "sw-TZ": [
+    {
+      "name": "sw-TZ-DaudiNeural",
+      "gender": "Male",
+      "display_name": "sw-TZ - sw-TZ-DaudiNeural (Male)"
+    },
+    {
+      "name": "sw-TZ-RehemaNeural",
+      "gender": "Female",
+      "display_name": "sw-TZ - sw-TZ-RehemaNeural (Female)"
+    }
+  ],
+  "ta-IN": [
+    {
+      "name": "ta-IN-PallaviNeural",
+      "gender": "Female",
+      "display_name": "ta-IN - ta-IN-PallaviNeural (Female)"
+    },
+    {
+      "name": "ta-IN-ValluvarNeural",
+      "gender": "Male",
+      "display_name": "ta-IN - ta-IN-ValluvarNeural (Male)"
+    }
+  ],
+  "ta-LK": [
+    {
+      "name": "ta-LK-KumarNeural",
+      "gender": "Male",
+      "display_name": "ta-LK - ta-LK-KumarNeural (Male)"
+    },
+    {
+      "name": "ta-LK-SaranyaNeural",
+      "gender": "Female",
+      "display_name": "ta-LK - ta-LK-SaranyaNeural (Female)"
+    }
+  ],
+  "ta-MY": [
+    {
+      "name": "ta-MY-KaniNeural",
+      "gender": "Female",
+      "display_name": "ta-MY - ta-MY-KaniNeural (Female)"
+    },
+    {
+      "name": "ta-MY-SuryaNeural",
+      "gender": "Male",
+      "display_name": "ta-MY - ta-MY-SuryaNeural (Male)"
+    }
+  ],
+  "ta-SG": [
+    {
+      "name": "ta-SG-AnbuNeural",
+      "gender": "Male",
+      "display_name": "ta-SG - ta-SG-AnbuNeural (Male)"
+    },
+    {
+      "name": "ta-SG-VenbaNeural",
+      "gender": "Female",
+      "display_name": "ta-SG - ta-SG-VenbaNeural (Female)"
+    }
+  ],
+  "te-IN": [
+    {
+      "name": "te-IN-MohanNeural",
+      "gender": "Male",
+      "display_name": "te-IN - te-IN-MohanNeural (Male)"
+    },
+    {
+      "name": "te-IN-ShrutiNeural",
+      "gender": "Female",
+      "display_name": "te-IN - te-IN-ShrutiNeural (Female)"
+    }
+  ],
+  "th-TH": [
+    {
+      "name": "th-TH-AcharaNeural",
+      "gender": "Female",
+      "display_name": "th-TH - th-TH-AcharaNeural (Female)"
+    },
+    {
+      "name": "th-TH-NiwatNeural",
+      "gender": "Male",
+      "display_name": "th-TH - th-TH-NiwatNeural (Male)"
+    },
+    {
+      "name": "th-TH-PremwadeeNeural",
+      "gender": "Female",
+      "display_name": "th-TH - th-TH-PremwadeeNeural (Female)"
+    }
+  ],
+  "tr-TR": [
+    {
+      "name": "tr-TR-AhmetNeural",
+      "gender": "Male",
+      "display_name": "tr-TR - tr-TR-AhmetNeural (Male)"
+    },
+    {
+      "name": "tr-TR-EmelNeural",
+      "gender": "Female",
+      "display_name": "tr-TR - tr-TR-EmelNeural (Female)"
+    }
+  ],
+  "uk-UA": [
+    {
+      "name": "uk-UA-OstapNeural",
+      "gender": "Male",
+      "display_name": "uk-UA - uk-UA-OstapNeural (Male)"
+    },
+    {
+      "name": "uk-UA-PolinaNeural",
+      "gender": "Female",
+      "display_name": "uk-UA - uk-UA-PolinaNeural (Female)"
+    }
+  ],
+  "ur-IN": [
+    {
+      "name": "ur-IN-GulNeural",
+      "gender": "Female",
+      "display_name": "ur-IN - ur-IN-GulNeural (Female)"
+    },
+    {
+      "name": "ur-IN-SalmanNeural",
+      "gender": "Male",
+      "display_name": "ur-IN - ur-IN-SalmanNeural (Male)"
+    }
+  ],
+  "ur-PK": [
+    {
+      "name": "ur-PK-AsadNeural",
+      "gender": "Male",
+      "display_name": "ur-PK - ur-PK-AsadNeural (Male)"
+    },
+    {
+      "name": "ur-PK-UzmaNeural",
+      "gender": "Female",
+      "display_name": "ur-PK - ur-PK-UzmaNeural (Female)"
+    }
+  ],
+  "uz-UZ": [
+    {
+      "name": "uz-UZ-MadinaNeural",
+      "gender": "Female",
+      "display_name": "uz-UZ - uz-UZ-MadinaNeural (Female)"
+    },
+    {
+      "name": "uz-UZ-SardorNeural",
+      "gender": "Male",
+      "display_name": "uz-UZ - uz-UZ-SardorNeural (Male)"
+    }
+  ],
+  "vi-VN": [
+    {
+      "name": "vi-VN-HoaiMyNeural",
+      "gender": "Female",
+      "display_name": "vi-VN - vi-VN-HoaiMyNeural (Female)"
+    },
+    {
+      "name": "vi-VN-NamMinhNeural",
+      "gender": "Male",
+      "display_name": "vi-VN - vi-VN-NamMinhNeural (Male)"
+    }
+  ],
+  "wuu-CN": [
+    {
+      "name": "wuu-CN-XiaotongNeural",
+      "gender": "Female",
+      "display_name": "wuu-CN - wuu-CN-XiaotongNeural (Female)"
+    },
+    {
+      "name": "wuu-CN-YunzheNeural",
+      "gender": "Male",
+      "display_name": "wuu-CN - wuu-CN-YunzheNeural (Male)"
+    }
+  ],
+  "yue-CN": [
+    {
+      "name": "yue-CN-XiaoMinNeural",
+      "gender": "Female",
+      "display_name": "yue-CN - yue-CN-XiaoMinNeural (Female)"
+    },
+    {
+      "name": "yue-CN-YunSongNeural",
+      "gender": "Male",
+      "display_name": "yue-CN - yue-CN-YunSongNeural (Male)"
+    }
+  ],
+  "zh-CN": [
+    {
+      "name": "zh-CN-XiaochenMultilingualNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaochenMultilingualNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaochenNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaochenNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaohanNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaohanNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaomengNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaomengNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaomoNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaomoNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoqiuNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoqiuNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaorouNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaorouNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoruiNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoruiNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoshuangNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoshuangNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoxiaoDialectsNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoxiaoDialectsNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoxiaoMultilingualNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoxiaoMultilingualNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoxiaoNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoxiaoNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoyanNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoyanNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoyiNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoyiNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoyouNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoyouNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaoyuMultilingualNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaoyuMultilingualNeural (Female)"
+    },
+    {
+      "name": "zh-CN-XiaozhenNeural",
+      "gender": "Female",
+      "display_name": "zh-CN - zh-CN-XiaozhenNeural (Female)"
+    },
+    {
+      "name": "zh-CN-YunfanMultilingualNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunfanMultilingualNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunfengNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunfengNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunhaoNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunhaoNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunjianNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunjianNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunjieNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunjieNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunxiNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunxiNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunxiaNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunxiaNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunxiaoMultilingualNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunxiaoMultilingualNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunyangNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunyangNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunyeNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunyeNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunyiMultilingualNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunyiMultilingualNeural (Male)"
+    },
+    {
+      "name": "zh-CN-YunzeNeural",
+      "gender": "Male",
+      "display_name": "zh-CN - zh-CN-YunzeNeural (Male)"
+    }
+  ],
+  "zh-CN-guangxi": [
+    {
+      "name": "zh-CN-guangxi-YunqiNeural",
+      "gender": "Male",
+      "display_name": "zh-CN-guangxi - zh-CN-guangxi-YunqiNeural (Male)"
+    }
+  ],
+  "zh-CN-henan": [
+    {
+      "name": "zh-CN-henan-YundengNeural",
+      "gender": "Male",
+      "display_name": "zh-CN-henan - zh-CN-henan-YundengNeural (Male)"
+    }
+  ],
+  "zh-CN-liaoning": [
+    {
+      "name": "zh-CN-liaoning-XiaobeiNeural",
+      "gender": "Female",
+      "display_name": "zh-CN-liaoning - zh-CN-liaoning-XiaobeiNeural (Female)"
+    },
+    {
+      "name": "zh-CN-liaoning-YunbiaoNeural",
+      "gender": "Male",
+      "display_name": "zh-CN-liaoning - zh-CN-liaoning-YunbiaoNeural (Male)"
+    }
+  ],
+  "zh-CN-shaanxi": [
+    {
+      "name": "zh-CN-shaanxi-XiaoniNeural",
+      "gender": "Female",
+      "display_name": "zh-CN-shaanxi - zh-CN-shaanxi-XiaoniNeural (Female)"
+    }
+  ],
+  "zh-CN-shandong": [
+    {
+      "name": "zh-CN-shandong-YunxiangNeural",
+      "gender": "Male",
+      "display_name": "zh-CN-shandong - zh-CN-shandong-YunxiangNeural (Male)"
+    }
+  ],
+  "zh-CN-sichuan": [
+    {
+      "name": "zh-CN-sichuan-YunxiNeural",
+      "gender": "Male",
+      "display_name": "zh-CN-sichuan - zh-CN-sichuan-YunxiNeural (Male)"
+    }
+  ],
+  "zh-HK": [
+    {
+      "name": "zh-HK-HiuGaaiNeural",
+      "gender": "Female",
+      "display_name": "zh-HK - zh-HK-HiuGaaiNeural (Female)"
+    },
+    {
+      "name": "zh-HK-HiuMaanNeural",
+      "gender": "Female",
+      "display_name": "zh-HK - zh-HK-HiuMaanNeural (Female)"
+    },
+    {
+      "name": "zh-HK-WanLungNeural",
+      "gender": "Male",
+      "display_name": "zh-HK - zh-HK-WanLungNeural (Male)"
+    }
+  ],
+  "zh-TW": [
+    {
+      "name": "zh-TW-HsiaoChenNeural",
+      "gender": "Female",
+      "display_name": "zh-TW - zh-TW-HsiaoChenNeural (Female)"
+    },
+    {
+      "name": "zh-TW-HsiaoYuNeural",
+      "gender": "Female",
+      "display_name": "zh-TW - zh-TW-HsiaoYuNeural (Female)"
+    },
+    {
+      "name": "zh-TW-YunJheNeural",
+      "gender": "Male",
+      "display_name": "zh-TW - zh-TW-YunJheNeural (Male)"
+    }
+  ],
+  "zu-ZA": [
+    {
+      "name": "zu-ZA-ThandoNeural",
+      "gender": "Female",
+      "display_name": "zu-ZA - zu-ZA-ThandoNeural (Female)"
+    },
+    {
+      "name": "zu-ZA-ThembaNeural",
+      "gender": "Male",
+      "display_name": "zu-ZA - zu-ZA-ThembaNeural (Male)"
+    }
+  ]
+}

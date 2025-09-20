@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge TTS Web App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .container-main {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+            padding: 2rem;
+            margin: 2rem auto;
+            max-width: 800px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .header h1 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        .header p {
+            color: #666;
+        }
+        .voice-stats {
+            text-align: center;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        .voice-selection {
+            background-color: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        select, textarea {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        select:disabled {
+            background-color: #eee;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        button:disabled {
+            background-color: #6c757d;
+            cursor: not-allowed;
+        }
+        .loading {
+            text-align: center;
+            padding: 1rem;
+            display: none;
+        }
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #007bff;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 2s linear infinite;
+            margin: 0 auto 1rem;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .status {
+            padding: 1rem;
+            border-radius: 4px;
+            margin: 1rem 0;
+            display: none;
+        }
+        .status.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .audio-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        audio {
+            width: 100%;
+            display: none;
+        }
+        .badge {
+            display: inline-block;
+            padding: 0.25em 0.4em;
+            font-size: 75%;
+            font-weight: 700;
+            line-height: 1;
+            text-align: center;
+            white-space: nowrap;
+            vertical-align: baseline;
+            border-radius: 0.25rem;
+        }
+        .badge-primary {
+            background-color: #007bff;
+            color: white;
+        }
+        .badge-secondary {
+            background-color: #6c757d;
+            color: white;
+        }
+        .badge-warning {
+            background-color: #ffc107;
+            color: #212529;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-main">
+        <div class="header">
+            <h1>Edge TTS Web Application</h1>
+            <p>Convert text to speech using Microsoft Edge's TTS technology</p>
+        </div>
+        
+        <div class="voice-stats" id="voice-stats">
+            <span class="badge badge-secondary">Loading voices...</span>
+        </div>
+        
+        <form id="tts-form">
+            <div class="voice-selection">
+                <h3>Voice Selection</h3>
+                
+                <div class="form-group">
+                    <label for="language-select">Language</label>
+                    <select id="language-select">
+                        <option value="">Select Language</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="country-select">Country/Region</label>
+                    <select id="country-select" disabled>
+                        <option value="">Select Country/Region</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender-select">Voice Gender</label>
+                    <select id="gender-select" disabled>
+                        <option value="">Select Gender</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="voice-select">Voice Name</label>
+                    <select id="voice-select" disabled>
+                        <option value="">Select Voice</option>
+                    </select>
+                </div>
+                
+                <!-- Hidden input to store selected voice -->
+                <input type="hidden" id="selected-voice" value="en-US-JennyNeural">
+            </div>
+            
+            <div class="form-group">
+                <label for="text-input">Text to Convert</label>
+                <textarea id="text-input" placeholder="Enter text to convert to speech...">Hello, welcome to the Edge TTS web application. This is a demonstration of text-to-speech conversion using Microsoft's Edge TTS technology. We now support over 550 voices across 154 locales!</textarea>
+            </div>
+            
+            <button type="submit" id="convert-btn">
+                <span id="button-text">Convert to Speech</span>
+            </button>
+        </form>
+        
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Converting text to speech...</p>
+        </div>
+        
+        <div id="status" class="status"></div>
+        
+        <div class="audio-container">
+            <audio id="audio-player" controls></audio>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // DOM elements
+            const form = document.getElementById('tts-form');
+            const textInput = document.getElementById('text-input');
+            const languageSelect = document.getElementById('language-select');
+            const countrySelect = document.getElementById('country-select');
+            const genderSelect = document.getElementById('gender-select');
+            const voiceSelect = document.getElementById('voice-select');
+            const selectedVoiceInput = document.getElementById('selected-voice');
+            const convertBtn = document.getElementById('convert-btn');
+            const buttonText = document.getElementById('button-text');
+            const audioPlayer = document.getElementById('audio-player');
+            const statusDiv = document.getElementById('status');
+            const loadingDiv = document.getElementById('loading');
+            const voiceStats = document.getElementById('voice-stats');
+            
+            // Voice data storage
+            let voiceData = {};
+            
+            // Initialize the application
+            initializeApp();
+            
+            // Application initialization
+            async function initializeApp() {
+                await loadVoiceData();
+                setupEventListeners();
+            }
+            
+            // Load voice data from server
+            async function loadVoiceData() {
+                try {
+                    const response = await fetch('/voices');
+                    if (response.ok) {
+                        voiceData = await response.json();
+                        populateLanguageDropdown();
+                        updateVoiceStats();
+                        console.log('Voice data loaded successfully');
+                    } else {
+                        throw new Error('Failed to load voice data');
+                    }
+                } catch (error) {
+                    console.error('Error loading voice data:', error);
+                    // Use fallback data
+                    voiceData = {
+                        'English': {
+                            'United States': {
+                                'Female': [{'name': 'en-US-JennyNeural', 'display_name': 'Jenny'}],
+                                'Male': [{'name': 'en-US-GuyNeural', 'display_name': 'Guy'}]
+                            }
+                        }
+                    };
+                    populateLanguageDropdown();
+                    voiceStats.innerHTML = '<span class="badge badge-warning">Using limited voice set</span>';
+                }
+            }
+            
+            // Set up event listeners
+            function setupEventListeners() {
+                languageSelect.addEventListener('change', handleLanguageChange);
+                countrySelect.addEventListener('change', handleCountryChange);
+                genderSelect.addEventListener('change', handleGenderChange);
+                voiceSelect.addEventListener('change', handleVoiceChange);
+                form.addEventListener('submit', handleFormSubmit);
+            }
+            
+            // Handle language selection change
+            function handleLanguageChange() {
+                const selectedLanguage = languageSelect.value;
+                console.log('Language selected:', selectedLanguage);
+                
+                // Reset dependent dropdowns
+                resetCountryDropdown();
+                resetGenderDropdown();
+                resetVoiceDropdown();
+                
+                if (selectedLanguage) {
+                    populateCountryDropdown(selectedLanguage);
+                }
+            }
+            
+            // Handle country selection change
+            function handleCountryChange() {
+                const selectedLanguage = languageSelect.value;
+                const selectedCountry = countrySelect.value;
+                console.log('Country selected:', selectedCountry);
+                
+                // Reset dependent dropdowns
+                resetGenderDropdown();
+                resetVoiceDropdown();
+                
+                if (selectedLanguage && selectedCountry) {
+                    populateGenderDropdown(selectedLanguage, selectedCountry);
+                }
+            }
+            
+            // Handle gender selection change
+            function handleGenderChange() {
+                const selectedLanguage = languageSelect.value;
+                const selectedCountry = countrySelect.value;
+                const selectedGender = genderSelect.value;
+                console.log('Gender selected:', selectedGender);
+                
+                // Reset dependent dropdown
+                resetVoiceDropdown();
+                
+                if (selectedLanguage && selectedCountry && selectedGender) {
+                    populateVoiceDropdown(selectedLanguage, selectedCountry, selectedGender);
+                }
+            }
+            
+            // Handle voice selection change
+            function handleVoiceChange() {
+                const selectedVoice = voiceSelect.value;
+                console.log('Voice selected:', selectedVoice);
+                selectedVoiceInput.value = selectedVoice;
+            }
+            
+            // Handle form submission
+            async function handleFormSubmit(e) {
+                e.preventDefault();
+                
+                const text = textInput.value.trim();
+                const voice = selectedVoiceInput.value;
+                
+                // Validate inputs
+                if (!text) {
+                    showStatus('Please enter some text to convert', 'error');
+                    return;
+                }
+                
+                if (!voice || voice === '') {
+                    showStatus('Please select a voice', 'error');
+                    return;
+                }
+                
+                // Show loading state
+                showLoading(true);
+                hideStatus();
+                audioPlayer.style.display = 'none';
+                
+                try {
+                    const response = await fetch('/tts', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            text: text,
+                            voice: voice
+                        })
+                    });
+                    
+                    if (!response.ok) {
+                        const errorData = await response.json();
+                        throw new Error(errorData.error || 'Conversion failed');
+                    }
+                    
+                    const data = await response.json();
+                    
+                    // Convert base64 to blob and create object URL
+                    const byteCharacters = atob(data.audio);
+                    const byteNumbers = new Array(byteCharacters.length);
+                    for (let i = 0; i < byteCharacters.length; i++) {
+                        byteNumbers[i] = byteCharacters.charCodeAt(i);
+                    }
+                    const byteArray = new Uint8Array(byteNumbers);
+                    const blob = new Blob([byteArray], {type: 'audio/mpeg'});
+                    const audioUrl = URL.createObjectURL(blob);
+                    
+                    // Set audio source and show player
+                    audioPlayer.src = audioUrl;
+                    audioPlayer.style.display = 'block';
+                    audioPlayer.play();
+                    
+                    showStatus('Conversion successful!', 'success');
+                } catch (error) {
+                    console.error('Error:', error);
+                    showStatus(`Error: ${error.message}`, 'error');
+                } finally {
+                    // Hide loading state
+                    showLoading(false);
+                }
+            }
+            
+            // Populate language dropdown
+            function populateLanguageDropdown() {
+                // Clear and set default option
+                languageSelect.innerHTML = '<option value="">Select Language</option>';
+                
+                // Add languages to the dropdown
+                const languages = Object.keys(voiceData).sort();
+                languages.forEach(language => {
+                    const option = document.createElement('option');
+                    option.value = language;
+                    option.textContent = language;
+                    languageSelect.appendChild(option);
+                });
+                
+                // Enable the language dropdown
+                languageSelect.disabled = false;
+            }
+            
+            // Populate country dropdown
+            function populateCountryDropdown(language) {
+                // Clear and set default option
+                countrySelect.innerHTML = '<option value="">Select Country/Region</option>';
+                
+                // Get countries for the selected language
+                const countries = Object.keys(voiceData[language] || {}).sort();
+                
+                if (countries.length > 0) {
+                    countries.forEach(country => {
+                        const option = document.createElement('option');
+                        option.value = country;
+                        option.textContent = country;
+                        countrySelect.appendChild(option);
+                    });
+                    
+                    // Enable the country dropdown
+                    countrySelect.disabled = false;
+                } else {
+                    countrySelect.disabled = true;
+                }
+            }
+            
+            // Populate gender dropdown
+            function populateGenderDropdown(language, country) {
+                // Clear and set default option
+                genderSelect.innerHTML = '<option value="">Select Gender</option>';
+                
+                // Get genders for the selected language and country
+                const countryData = voiceData[language]?.[country] || {};
+                const genders = Object.keys(countryData).sort();
+                
+                let hasValidGenders = false;
+                genders.forEach(gender => {
+                    // Only show genders that have voices
+                    const voices = countryData[gender] || [];
+                    if (voices.length > 0) {
+                        const option = document.createElement('option');
+                        option.value = gender;
+                        option.textContent = gender;
+                        genderSelect.appendChild(option);
+                        hasValidGenders = true;
+                    }
+                });
+                
+                // Enable/disable the gender dropdown
+                genderSelect.disabled = !hasValidGenders;
+            }
+            
+            // Populate voice dropdown
+            function populateVoiceDropdown(language, country, gender) {
+                // Clear and set default option
+                voiceSelect.innerHTML = '<option value="">Select Voice</option>';
+                
+                // Get voices for the selected language, country, and gender
+                const voices = voiceData[language]?.[country]?.[gender] || [];
+                
+                if (voices.length > 0) {
+                    voices.forEach(voice => {
+                        const option = document.createElement('option');
+                        option.value = voice.name;
+                        option.textContent = voice.display_name;
+                        voiceSelect.appendChild(option);
+                    });
+                    
+                    // Enable the voice dropdown
+                    voiceSelect.disabled = false;
+                } else {
+                    voiceSelect.disabled = true;
+                }
+            }
+            
+            // Reset country dropdown
+            function resetCountryDropdown() {
+                countrySelect.innerHTML = '<option value="">Select Country/Region</option>';
+                countrySelect.disabled = true;
+            }
+            
+            // Reset gender dropdown
+            function resetGenderDropdown() {
+                genderSelect.innerHTML = '<option value="">Select Gender</option>';
+                genderSelect.disabled = true;
+            }
+            
+            // Reset voice dropdown
+            function resetVoiceDropdown() {
+                voiceSelect.innerHTML = '<option value="">Select Voice</option>';
+                voiceSelect.disabled = true;
+                selectedVoiceInput.value = '';
+            }
+            
+            // Update voice statistics
+            function updateVoiceStats() {
+                let languageCount = Object.keys(voiceData).length;
+                let countryCount = 0;
+                let voiceCount = 0;
+                
+                for (let language in voiceData) {
+                    countryCount += Object.keys(voiceData[language]).length;
+                    for (let country in voiceData[language]) {
+                        for (let gender in voiceData[language][country]) {
+                            voiceCount += voiceData[language][country][gender].length;
+                        }
+                    }
+                }
+                
+                voiceStats.innerHTML = `<span class="badge badge-primary">Available: ${languageCount} languages, ${countryCount} countries, ${voiceCount} voices</span>`;
+            }
+            
+            // Show status message
+            function showStatus(message, type) {
+                statusDiv.textContent = message;
+                statusDiv.className = `status ${type}`;
+                statusDiv.style.display = 'block';
+            }
+            
+            // Hide status message
+            function hideStatus() {
+                statusDiv.style.display = 'none';
+            }
+            
+            // Show/hide loading state
+            function showLoading(show) {
+                if (show) {
+                    loadingDiv.style.display = 'block';
+                    convertBtn.disabled = true;
+                    buttonText.textContent = 'Converting...';
+                } else {
+                    loadingDiv.style.display = 'none';
+                    convertBtn.disabled = false;
+                    buttonText.textContent = 'Convert to Speech';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

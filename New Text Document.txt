@@ -1,0 +1,17 @@
+mmoa2010.pythonanywhere.com
+
+import sys
+import os
+
+# ----- عدّل السطرين دول بس -----
+# استبدل 'yourusername' باسم المستخدم بتاعك
+# استبدل 'tts_engine' باسم مجلد المشروع بتاعك
+path = '/home/mmoa2010' 
+# ---------------------------------
+
+if path not in sys.path:
+    sys.path.insert(0, path)
+
+# استيراد التطبيق بتاعنا من ملف app.py
+from tts_webapp import app as application
+
